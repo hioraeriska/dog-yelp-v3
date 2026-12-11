@@ -1,5 +1,6 @@
 // Your Dog's One-Line Yelp Review of Living With You
 // Writes a single review line (<= 199 characters) to entry.txt.
+// The dog rates the household three stars and collects a cheese tax.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
